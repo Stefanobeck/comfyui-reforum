@@ -102,4 +102,4 @@ Copy this folder into `ComfyUI/custom_nodes/` and restart ComfyUI. No dependenci
 - The 2D Perlin noise (`perlin_clean.py`) is our own clean-room implementation of Ken Perlin's public algorithm,
   matching Deforum's noise bit for bit.
 
-The licence texts are in [LICENSE](LICENSE).
+The licence of this package is in [LICENSE](LICENSE) (MIT); the notices of the original Deforum code it ports, and of the third-party code they include, are in [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES).
