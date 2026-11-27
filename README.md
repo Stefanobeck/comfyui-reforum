@@ -10,9 +10,11 @@ It is not affiliated with, nor endorsed by, the Deforum team. All credit for the
 
 ## Why
 
-The existing Deforum nodes for ComfyUI no longer load on recent ComfyUI (they rely on the old auto-queue, on a
-hook into ComfyUI's executor and on Deforum Studio, which pins numpy 1.x and an old diffusers). This package
-ports the engine itself, so it runs inside one node with ComfyUI's own samplers.
+The official [deforum-comfy-nodes](https://github.com/XmYx/deforum-comfy-nodes) by XmYx and the Deforum team were
+written for an earlier ComfyUI (the old auto-queue, a hook into ComfyUI's executor, Deforum Studio with numpy 1.x)
+and, at the time of writing, do not load on ComfyUI 0.40+. Reforum is a different, smaller thing, not a
+replacement: it ports the engine itself so it runs inside one node with ComfyUI's own samplers. If the official
+nodes work on your ComfyUI, use them: they do much more.
 
 ## Nodes
 
@@ -94,6 +96,12 @@ Copy this folder into `ComfyUI/custom_nodes/` and restart ComfyUI. No dependenci
 
 ## Credits
 
+Reforum exists only because of other people's work. It is not affiliated with, nor endorsed by, any of them.
+Found a missing or wrong credit? Open an issue and we fix it.
+
+- **[deforum-comfy-nodes](https://github.com/XmYx/deforum-comfy-nodes)** by XmYx and the Deforum team — the
+  official Deforum nodes for ComfyUI, and the reason people expect Deforum in ComfyUI at all. No code was taken
+  from it.
 - **Deforum** — the extension for AUTOMATIC1111 ([deforum-art/sd-webui-deforum](https://github.com/deforum-art/sd-webui-deforum))
   and the Deforum Stable Diffusion notebook, by *deforum and contributors*. Only code released under the MIT
   License was ported: the extension as of commit `a7b829e` (2023-08-10) and the notebook.
