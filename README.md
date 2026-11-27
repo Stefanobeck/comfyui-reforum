@@ -1,5 +1,7 @@
 # Reforum: Deforum animations for ComfyUI
 
+> Part of **[Vidlamp](https://github.com/Stefanobeck/vidlamp)**, the free app that turns ComfyUI into a simple studio for images, videos, music and voices. These nodes work in any ComfyUI, with or without Vidlamp.
+
 **Reforum** (formerly "Deforum revived") brings Deforum animations back to ComfyUI: an **unofficial**, revived port
 of the [Deforum](https://deforum.github.io/) animation engine — the one of the
 AUTOMATIC1111 extension — to ComfyUI 0.40+ (Python 3.13, torch 2.10, numpy 2). The classic Deforum look:
@@ -93,6 +95,20 @@ Copy this folder into `ComfyUI/custom_nodes/` and restart ComfyUI. No dependenci
 ## Tests
 
 `python tests/test_render.py` runs the render loop with a fake sampler (no model, CPU only).
+
+## About Vidlamp
+
+[Vidlamp](https://github.com/Stefanobeck/vidlamp) is a free Windows app that sits on top of ComfyUI and turns it into
+a simple studio. Each job is a tool with a clear name ("Animate an image", "Edit an image with an instruction",
+"Upscale and restore") and a short form: you give a photo, write a few words, press **Create**. Vidlamp builds the
+workflow, runs it in your own ComfyUI and puts the result in a gallery. Images, videos, music and voices; everything
+runs on your PC, and your files stay there.
+
+Vidlamp uses these nodes for its Deforum animations. We publish the nodes on their own so that anyone can use them in their workflows.
+
+[Download Vidlamp](https://github.com/Stefanobeck/vidlamp/releases) ·
+[Tutorials on YouTube](https://www.youtube.com/@tutorial3d) ·
+[Support the project on Patreon](https://www.patreon.com/c/stefanobeck)
 
 ## Credits
 
